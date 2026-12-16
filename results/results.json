@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39",
+    "cpu_count": 4,
+    "versions": {
+      "pytest": "9.2.0",
+      "mutmut": "3.10.0",
+      "cosmic-ray": "8.9.0",
+      "pytest-gremlins": "1.16.0",
+      "poodle": "1.4.0"
+    }
+  },
+  "results": [
+    {
+      "tool": "mutmut",
+      "suite": "weak",
+      "total": 26,
+      "killed": 12,
+      "survived": 14,
+      "other": 0,
+      "seconds": 2.3,
+      "score": 46.2
+    },
+    {
+      "tool": "mutmut",
+      "suite": "strong",
+      "total": 26,
+      "killed": 24,
+      "survived": 2,
+      "other": 0,
+      "seconds": 2.4,
+      "score": 92.3
+    },
+    {
+      "tool": "cosmic-ray",
+      "suite": "weak",
+      "total": 79,
+      "killed": 50,
+      "survived": 29,
+      "other": 0,
+      "seconds": 34.1,
+      "score": 63.3
+    },
+    {
+      "tool": "cosmic-ray",
+      "suite": "strong",
+      "total": 79,
+      "killed": 76,
+      "survived": 3,
+      "other": 0,
+      "seconds": 31.0,
+      "score": 96.2
+    },
+    {
+      "tool": "pytest-gremlins",
+      "suite": "weak",
+      "total": 17,
+      "killed": 11,
+      "survived": 6,
+      "other": 0,
+      "seconds": 7.2,
+      "score": 64.7
+    },
+    {
+      "tool": "pytest-gremlins",
+      "suite": "strong",
+      "total": 17,
+      "killed": 17,
+      "survived": 0,
+      "other": 0,
+      "seconds": 7.1,
+      "score": 100.0
+    },
+    {
+      "tool": "poodle",
+      "suite": "weak",
+      "total": 38,
+      "killed": 23,
+      "survived": 15,
+      "other": 0,
+      "seconds": 6.7,
+      "score": 60.5
+    },
+    {
+      "tool": "poodle",
+      "suite": "strong",
+      "total": 38,
+      "killed": 37,
+      "survived": 1,
+      "other": 0,
+      "seconds": 6.4,
+      "score": 97.4
+    }
+  ]
+}
