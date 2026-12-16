@@ -122,6 +122,15 @@ poodle は既定で（CPU数 − 1）個のワーカーで並列に実行しま�
 - pytest の使い方を変えずに導入し、CI でも回したいなら pytest-gremlins が向いています。ミュータントの数がしぼってあるので、見逃しの一覧が短く済みます。
 - 時間をかけてでも見逃しを多く拾いたいなら cosmic-ray が向いています。この検証で、本当に足りない確認を見つけたのは cosmic-ray だけでした。
 
+## ツールごとの書き方
+
+設定ファイルの書き方、実行と結果の見方、見逃しの除外、CI での使い方を、ツールごとに1ページにまとめました。[docs/](docs/README.md) から見られます。
+
+- [mutmut](docs/mutmut.md)
+- [cosmic-ray](docs/cosmic-ray.md)
+- [pytest-gremlins](docs/pytest-gremlins.md)
+- [poodle](docs/poodle.md)
+
 ## 自分で動かす
 
 Python 3.11 以上が必要です。
@@ -154,4 +163,5 @@ tests/strong/                    強いテスト（行カバレッジ100%）
 scripts/benchmark.py             4つのツールを実行して比べるスクリプト
 results/                         実行結果（JSON と Markdown の表）
 .github/workflows/mutation.yml   CI の設定
+docs/                            ツールごとの書き方の早見表
 ```
