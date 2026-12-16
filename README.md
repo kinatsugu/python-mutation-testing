@@ -143,6 +143,8 @@ python scripts/benchmark.py mutmut pytest-gremlins
 
 `scripts/benchmark.py` は、ツールごとの設定ファイルやキャッシュが混ざらないよう、毎回一時ディレクトリに `src/`、`pyproject.toml`、対象のテストをコピーしてから実行します。
 
+GitHub Actions でも同じスクリプトを実行し、結果の表をジョブのサマリーに出しています（[`.github/workflows/mutation.yml`](.github/workflows/mutation.yml)）。
+
 ## ファイルの構成
 
 ```text
@@ -151,4 +153,5 @@ tests/weak/                      弱いテスト（行カバレッジ100%）
 tests/strong/                    強いテスト（行カバレッジ100%）
 scripts/benchmark.py             4つのツールを実行して比べるスクリプト
 results/                         実行結果（JSON と Markdown の表）
+.github/workflows/mutation.yml   CI の設定
 ```
